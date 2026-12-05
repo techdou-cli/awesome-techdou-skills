@@ -128,6 +128,8 @@ Refer to each skill's own README for dependencies and configuration.
 | **objstore** | S3-compatible object store client. AWS S3 / R2 / OSS / COS / MinIO / B2 / Wasabi. Bucket CRUD, sync, pre-signed URLs, multi-profile credentials. | [techdou-cli/objstore](https://github.com/techdou-cli/objstore) |
 
 <!-- BEGIN AUTOMATIC SKILLS -->
+<!-- catalog-checked: 2026-12-05 -->
+
 <!-- END AUTOMATIC SKILLS -->
 
 ---
