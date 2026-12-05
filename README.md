@@ -127,6 +127,9 @@ Refer to each skill's own README for dependencies and configuration.
 |---|---|---|
 | **objstore** | S3-compatible object store client. AWS S3 / R2 / OSS / COS / MinIO / B2 / Wasabi. Bucket CRUD, sync, pre-signed URLs, multi-profile credentials. | [techdou-cli/objstore](https://github.com/techdou-cli/objstore) |
 
+<!-- BEGIN AUTOMATIC SKILLS -->
+<!-- END AUTOMATIC SKILLS -->
+
 ---
 
 <a id="中文"></a>
@@ -155,6 +158,8 @@ git clone https://github.com/techdou-cli/<skill-name>.git ~/.agents/skills/<skil
 ```
 
 具体依赖和配置见各 skill 自己的 README。
+
+公开目录由 GitHub Actions 每小时同步。新仓库只需在组织下公开发布，并在默认分支根目录提供有效的 `SKILL.md`。
 
 ---
 

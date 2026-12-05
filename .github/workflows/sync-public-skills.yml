@@ -1,0 +1,45 @@
+name: Sync Awesome public skills index
+
+on:
+  schedule:
+    - cron: '37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-public-skills-main
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'techdou-cli/awesome-techdou-skills' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          path: awesome
+      - uses: actions/checkout@v6
+        with:
+          repository: techdou-cli/techdou-cli
+          ref: main
+          path: cli
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - run: node cli/scripts/sync-public-skills.js awesome awesome cli/catalog/projects.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Publish the index when it changes
+        working-directory: awesome
+        run: |
+          git add -- README.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m '同步组织公开技能索引'
+          git push origin HEAD:refs/heads/main
