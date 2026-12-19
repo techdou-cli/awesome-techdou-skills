@@ -66,14 +66,15 @@ Refer to each skill's own README for dependencies and configuration.
 <td width="50%" valign="top"><a href="https://github.com/techdou-cli/mono-diagram"><img src="https://raw.githubusercontent.com/techdou-cli/mono-diagram/HEAD/.github/readme/techdou-show.webp?v=3d8bf0d8d1c8" width="340" alt="mono-diagram cover"></a><br><strong><a href="https://github.com/techdou-cli/mono-diagram">mono-diagram</a></strong><br><a href="https://github.com/techdou-cli/mono-diagram/blob/HEAD/README.md">简体中文</a> · <a href="https://github.com/techdou-cli/mono-diagram/blob/HEAD/README.en.md">English</a></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><strong><a href="https://github.com/techdou-cli/nenu-thesis-format">nenu-thesis-format</a></strong><br><a href="https://github.com/techdou-cli/nenu-thesis-format/blob/HEAD/README.md">简体中文</a></td>
 <td width="50%" valign="top"><a href="https://github.com/techdou-cli/omml-formula-skill"><img src="https://raw.githubusercontent.com/techdou-cli/omml-formula-skill/HEAD/.github/readme/techdou-show.webp?v=44f21c782869" width="340" alt="omml-formula-skill cover"></a><br><strong><a href="https://github.com/techdou-cli/omml-formula-skill">omml-formula-skill</a></strong><br><a href="https://github.com/techdou-cli/omml-formula-skill/blob/HEAD/README.md">简体中文</a> · <a href="https://github.com/techdou-cli/omml-formula-skill/blob/HEAD/README.en.md">English</a></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/techdou-cli/paper-reading"><img src="https://raw.githubusercontent.com/techdou-cli/paper-reading/HEAD/.github/readme/techdou-show.webp?v=10a6d438e0fc" width="340" alt="paper-reading cover"></a><br><strong><a href="https://github.com/techdou-cli/paper-reading">paper-reading</a></strong><br><a href="https://github.com/techdou-cli/paper-reading/blob/HEAD/README.md">简体中文</a> · <a href="https://github.com/techdou-cli/paper-reading/blob/HEAD/README.en.md">English</a></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="https://github.com/techdou-cli/research-paper-hub"><img src="https://raw.githubusercontent.com/techdou-cli/research-paper-hub/HEAD/.github/readme/techdou-show.webp?v=e43bd8713bc5" width="340" alt="research-paper-hub cover"></a><br><strong><a href="https://github.com/techdou-cli/research-paper-hub">research-paper-hub</a></strong><br><a href="https://github.com/techdou-cli/research-paper-hub/blob/HEAD/README.md">简体中文</a> · <a href="https://github.com/techdou-cli/research-paper-hub/blob/HEAD/README.en.md">English</a></td>
-<td width="50%" valign="top"><a href="https://github.com/techdou-cli/research-visual-analytics"><img src="https://raw.githubusercontent.com/techdou-cli/research-visual-analytics/HEAD/.github/readme/techdou-show.webp?v=bd0e14e097d5" width="340" alt="research-visual-analytics cover"></a><br><strong><a href="https://github.com/techdou-cli/research-visual-analytics">research-visual-analytics</a></strong><br><a href="https://github.com/techdou-cli/research-visual-analytics/blob/HEAD/README.md">简体中文</a> · <a href="https://github.com/techdou-cli/research-visual-analytics/blob/HEAD/README.en.md">English</a></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://github.com/techdou-cli/research-visual-analytics"><img src="https://raw.githubusercontent.com/techdou-cli/research-visual-analytics/HEAD/.github/readme/techdou-show.webp?v=bd0e14e097d5" width="340" alt="research-visual-analytics cover"></a><br><strong><a href="https://github.com/techdou-cli/research-visual-analytics">research-visual-analytics</a></strong><br><a href="https://github.com/techdou-cli/research-visual-analytics/blob/HEAD/README.md">简体中文</a> · <a href="https://github.com/techdou-cli/research-visual-analytics/blob/HEAD/README.en.md">English</a></td>
 <td width="50%" valign="top"><a href="https://github.com/techdou-cli/visualization-innovation"><img src="https://raw.githubusercontent.com/techdou-cli/visualization-innovation/HEAD/.github/readme/techdou-show.webp?v=30c9c34bcc48" width="340" alt="visualization-innovation cover"></a><br><strong><a href="https://github.com/techdou-cli/visualization-innovation">visualization-innovation</a></strong><br><a href="https://github.com/techdou-cli/visualization-innovation/blob/HEAD/README.md">简体中文</a> · <a href="https://github.com/techdou-cli/visualization-innovation/blob/HEAD/README.en.md">English</a></td>
 </tr>
 </table>
@@ -292,7 +293,13 @@ Refer to each skill's own README for dependencies and configuration.
 | **objstore** | S3-compatible object store client. AWS S3 / R2 / OSS / COS / MinIO / B2 / Wasabi. Bucket CRUD, sync, pre-signed URLs, multi-profile credentials. | [techdou-cli/objstore](https://github.com/techdou-cli/objstore) |
 
 <!-- BEGIN AUTOMATIC SKILLS -->
-<!-- catalog-checked: 2026-12-05 -->
+<!-- catalog-checked: 2026-12-19 -->
+
+### More public skills | 其他公开技能
+
+| Skill | Description | Repo |
+|---|---|---|
+| **nenu-thesis-format** | 东北师范大学硕博学位论文排版与审查 Agent Skill，支持自然科学、人文社科和英文模板、Word 生成、交叉引用与格式核查。 | [techdou-cli/nenu-thesis-format](https://github.com/techdou-cli/nenu-thesis-format) |
 
 <!-- END AUTOMATIC SKILLS -->
 
@@ -331,7 +338,7 @@ git clone https://github.com/techdou-cli/<skill-name>.git ~/.agents/skills/<skil
 
 ## 统计
 
-- **共 42 个 skill**，覆盖模型调用与委派、学术研究、教育教学、视频生成、图像处理、音频语音、文档发布、开发工具、集成接入、存储基础设施 10 大领域
+- **共 43 个 skill**，覆盖模型调用与委派、学术研究、教育教学、视频生成、图像处理、音频语音、文档发布、开发工具、集成接入、存储基础设施 10 大领域
 - 兼容 ZCode、Claude Code、OpenAI Codex、OpenCode 等 Agent 客户端
 - README 统一风格：一句话定位 / 安装与更新 / 使用 / 场景参考 / 维护与来源
 - API 密钥和本地环境配置按各仓库的说明保管。
